@@ -1,16 +1,16 @@
-## Hi there 👋
+```bash
+$ whoami
+Joe Hassan
 
-<!--
-**vowez-cobra9/vowez-cobra9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$ cat role.txt
+Backend Engineer · Sao Paulo, Brazil
 
-Here are some ideas to get you started:
+$ echo $STACK
+Dart · Elixir · Docker · AWS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ uptime
+learning React, building a Markdown knowledge base
+
+$ cat weekend.txt
+bouldering
+```
